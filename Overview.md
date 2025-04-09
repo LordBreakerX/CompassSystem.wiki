@@ -1,4 +1,15 @@
 Welcome to the CompassSystem wiki!
 
+## [Importing to Unity](Importing-to-Unity)  
 
-## [Getting Started](Getting-Started)
+
+## [Creating the Compass UI](Creating-the-Compass)  
+
+
+## [Creating the Landmarks](Creating-the-Landmarks)  
+
+
+## [Configuring Landmark Icon Options](Configuring-Landmark-Icon-Options)  
+
+
+## [Coding Custom Landmark Behavior](Coding-Custom-Landmark-Behaviour)  
