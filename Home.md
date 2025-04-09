@@ -1,4 +1,4 @@
 Welcome to the CompassSystem wiki!
 
 
-[#Getting Started](Getting-Started)
+## [Getting Started](Getting-Started)
