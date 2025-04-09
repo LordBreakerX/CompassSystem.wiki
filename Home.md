@@ -1,3 +1,3 @@
 Welcome to the CompassSystem wiki!
 
-← | [Getting Started](Getting-Started) →
+| ← [Previous: Introduction](Introduction) | [Next: Setup](Setup) → |
