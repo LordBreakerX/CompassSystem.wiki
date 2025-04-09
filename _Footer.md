@@ -1,1 +1,1 @@
-[Next Page](Next-Page) →
+[Getting Started](Getting Started) →
