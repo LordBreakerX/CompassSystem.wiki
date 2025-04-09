@@ -1,1 +1,1 @@
-← [Previous Page](Prev-Page) | [Next Page](Next-Page) →
+[Next Page](Next-Page) →
