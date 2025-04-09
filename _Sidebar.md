@@ -1,4 +1,4 @@
-# Table of Contents
+# Pages
 
 ## [Home](Home)  
 
