@@ -6,7 +6,7 @@ This wiki provides documentation for setting up and customizing the Compass Syst
 
 ## [Importing to Unity](Importing-to-Unity)
 
-Learn how to download the CompassSystem as either a Unity package or the full project.  
+Learn how to download the Compass system as either a Unity package or the full project.  
 This section also covers how to import the package into your Unity project.  
 It expands on the README with additional images for clarity.
 
