@@ -1,4 +1,4 @@
-# Pages
+# Wiki Table of Contents
 
 ## [Home](Home)  
 
