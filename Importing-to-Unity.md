@@ -4,23 +4,23 @@ You can integrate the Compass system into your Unity project by either importing
 
 1. In this repository, navigate to the `UnityPackages` folder.
 
-![Test](https://github.com/LordBreakerX/CompassSystem/blob/main/Images/Compass_Folder.png)
+![UnityPackages Folder](https://github.com/LordBreakerX/CompassSystem/blob/main/Images/Compass_Folder.png)
 
 2. Choose one of the following packages:
    - `CompassSystem`: Contains only the core compass system.
    - `CompassSystem_WithDemo`: Includes the core system along with a demo scene.
 
-![Test](https://github.com/LordBreakerX/CompassSystem/blob/main/Images/Compass_Packages.png)
+![Unity Packages](https://github.com/LordBreakerX/CompassSystem/blob/main/Images/Compass_Packages.png)
 
 3. Click on your preferred package, then click the three dots (`...`) on the right side.
 4. Select **Download** from the dropdown menu.
 
-![Test](https://github.com/LordBreakerX/CompassSystem/blob/main/Images/Compass_Download.png)
+![Downloading Unity Packages](https://github.com/LordBreakerX/CompassSystem/blob/main/Images/Compass_Download.png)
 
 5. Open your Unity project.
 6. In the **Project** window, right-click and choose **Import Package > Custom Package...**.
 
-![Test](https://github.com/LordBreakerX/CompassSystem/blob/main/Images/Compass_CustomPackage.png)
+![Unity Custom Package Button](https://github.com/LordBreakerX/CompassSystem/blob/main/Images/Compass_CustomPackage.png)
 
 7. Locate the `.unitypackage` file you just downloaded and click **Open** to import it.
 
@@ -30,11 +30,11 @@ You can integrate the Compass system into your Unity project by either importing
 
 1. From the root of the repository, click the green **Code** button.
 
-![Test](https://github.com/LordBreakerX/CompassSystem/blob/main/Images/Compass_CodeButton.png)
+![Repo Green Code Button](https://github.com/LordBreakerX/CompassSystem/blob/main/Images/Compass_CodeButton.png)
 
 2. Select **Download ZIP** from the dropdown menu.
 
-![Test](https://github.com/LordBreakerX/CompassSystem/blob/main/Images/Compass_DownloadProject.png)
+![Download Zip](https://github.com/LordBreakerX/CompassSystem/blob/main/Images/Compass_DownloadProject.png)
 
 3. Unzip the downloaded file.
 4. You can now either:
