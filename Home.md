@@ -1,15 +1,38 @@
-Welcome to the CompassSystem wiki!
+# Welcome to the CompassSystem Wiki
 
-## [Importing to Unity](Importing-to-Unity)  
-Explains how to download the compass system as either a package or the entire unity project. Also explains how you can import the packages into unity. Is the same as the readme except for added images.
+This wiki provides documentation for setting up and customizing the CompassSystem in Unity. Use the links below to navigate through different sections.
 
-## [Creating the Compass UI](Creating-the-Compass)  
+---
 
+## [Importing to Unity](Importing-to-Unity)
 
-## [Creating the Landmarks](Creating-the-Landmarks)  
+Learn how to download the CompassSystem as either a Unity package or the full project.  
+This section also covers how to import the package into your Unity project.  
+It expands on the README with additional images for clarity.
 
+---
 
-## [Configuring Landmark Icon Options](Configuring-Landmark-Icon-Options)  
+## [Creating the Compass](Creating-the-Compass)
 
+A detailed guide for building the compass UI and configuring the main Compass script.  
+This is the core setup required to get the system working in your scene.
 
-## [Coding Custom Landmark Behavior](Coding-Custom-Landmark-Behaviour)  
+---
+
+## [Configuring Landmark Icon Options](Configuring-Landmark-Icon-Options)
+
+Instructions for adding and managing custom icons used by landmarks in the compass system.
+
+---
+
+## [Creating the Landmarks](Creating-the-Landmarks)
+
+Step-by-step instructions for creating landmarks that will appear on the compass.  
+Covers both setup and configuration in the Unity Editor.
+
+---
+
+## [Coding Custom Landmark Behavior](Coding-Custom-Landmark-Behaviour)
+
+A guide for implementing custom landmark behavior by extending the base `Landmark` class.  
+Includes a sample implementation to help you get started.
