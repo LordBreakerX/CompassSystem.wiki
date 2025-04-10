@@ -24,8 +24,6 @@ You can integrate the Compass system into your Unity project by either importing
 
 7. Locate the `.unitypackage` file you just downloaded and click **Open** to import it.
 
-![Test](https://github.com/LordBreakerX/CompassSystem/blob/main/Images/Compass_ImportPackage.png)
-
 > ℹ️ **Note:** If you imported the `CompassSystem_WithDemo` package and want to remove the demo content, you can delete the `LordBreakerX/CompassSystem/Demo` folder from your project's `Assets` directory.
 
 ## Option 2: Downloading the Full Project as a ZIP
