@@ -3,6 +3,7 @@ You can integrate the Compass system into your Unity project by either importing
 #### Option 1: Importing the Unity Package
 
 1. In this repository, navigate to the `UnityPackages` folder.
+
 2. Choose one of the following packages:
    - `CompassSystem`: Contains only the core compass system.
    - `CompassSystem_WithDemo`: Includes the core system along with a demo scene.
