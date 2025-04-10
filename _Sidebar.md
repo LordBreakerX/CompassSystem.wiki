@@ -5,13 +5,13 @@
 ## [Importing to Unity](Importing-to-Unity)  
 
 
-## [Creating the Compass UI](Creating-the-Compass)  
-
-
-## [Creating the Landmarks](Creating-the-Landmarks)  
+## [Creating the Compass](Creating-the-Compass)  
 
 
 ## [Configuring Landmark Icon Options](Configuring-Landmark-Icon-Options)  
+
+
+## [Creating the Landmarks](Creating-the-Landmarks)  
 
 
 ## [Coding Custom Landmark Behavior](Coding-Custom-Landmark-Behaviour)  
