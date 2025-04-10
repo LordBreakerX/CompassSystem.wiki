@@ -1,6 +1,6 @@
 # Welcome to the Compass System Wiki
 
-This wiki provides documentation for setting up and customizing the CompassSystem in Unity. Use the links below to navigate through different sections.
+This wiki provides documentation for setting up and customizing the Compass System in Unity. Use the links below to navigate through different sections.
 
 ---
 
