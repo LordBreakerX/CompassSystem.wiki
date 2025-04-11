@@ -53,7 +53,7 @@ Create the following children under `CompassController`:
      - **Y Position**: `-25`
      - **Width**: `1742`
      - **Height**: `120`  
-       *(Adjust height if your compass icons are larger.)*
+       *(Adjust the height based on your icon's maximum size. See the configuration section for more information.)*
    - Add a **Rect Mask 2D** component from the **Inspector**.
 
 ---
