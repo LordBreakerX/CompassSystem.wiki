@@ -22,7 +22,7 @@ This setup ensures the compass visuals appear correctly in your scene and are re
 ---
 
 ## [Compass Controller Configuration](Compass-Controller-Configuration)
-
+provides details on how to configure the compass controller. THis section will cover how to connect the compass to the player so that compass can change based on the players position in the world. Will also cover adding directional based icons to the compass. Also covers how to configure the fading and size changing of the compass. Explains the unity events exposed from the script and what triggers them. Also goes breakdown all of the properties and what they do.
 
 
 ---
