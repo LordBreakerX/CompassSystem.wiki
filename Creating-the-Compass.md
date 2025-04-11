@@ -1,4 +1,4 @@
-# Creating the UI
+# Creating the User Interface (UI)
 
 In this section, you'll learn how to create the compass UI and configure it to work with the `Compass Controller` script. We'll walk through setting up the UI based on the demo setup, and then cover each of the script's properties and what they do.
 
