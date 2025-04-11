@@ -5,7 +5,7 @@
 ### [Importing to Unity](Importing-to-Unity)  
 
 
-### [Creating the Compass](Creating-the-Compass)  
+### [Creating the User Interface (UI)](Creating-the-User-Interface-(UI))  
 
 
 ### [Configuring Landmark Icon Options](Configuring-Landmark-Icon-Options)  
