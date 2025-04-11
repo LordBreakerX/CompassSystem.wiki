@@ -65,4 +65,4 @@ After completing the above steps, your compass UI should look similar to the ima
 
 ## Next Steps: Configuring the Compass Controller
 
-Now that the UI is set up, the next section will guide you through configuring the `Compass Controller` script. You'll learn how to link it to your landmarks and understand what each property does.
+Now that the UI is set up, the next section will guide you through configuring the `Compass Controller` script. You'll learn how to link it to your player and understand what each property does.
