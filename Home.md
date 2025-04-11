@@ -21,6 +21,12 @@ This setup ensures the compass visuals appear correctly in your scene and are re
 
 ---
 
+## [Compass Controller Configuration](Creating-the-User-Interface-(UI))
+
+
+
+---
+
 ## [Configuring Landmark Icon Options](Configuring-Landmark-Icon-Options)
 
 Instructions for adding and managing custom icons used by landmarks in the compass system.
