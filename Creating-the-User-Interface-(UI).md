@@ -1,68 +1,82 @@
-In this section, you'll learn how to create the compass UI and configure it to work with the `Compass Controller` script. We'll walk through setting up the UI based on the demo setup, and then cover each of the script's properties and what they do.
+## [Creating the User Interface (UI)](Creating-the-User-Interface-(UI))
 
-> **Note:** This guide follows the steps used to create the demo. You're encouraged to tweak the values to best suit your own project.
+This section provides a step-by-step guide to building the UI for the compass system.  
+You’ll create the visual layout used to display directional icons and other compass elements in your scene.
+
+> **Note:** This guide follows the layout from the demo. You're encouraged to modify values to fit your project's style and needs.
 
 ---
 
 ## Step 1: Set Up the Compass UI
 
-Follow the steps below to create the compass UI in your Unity scene.
+Follow the instructions below to build the compass UI in your Unity scene.
 
 ### 1. Create a Canvas
 
-- In your Unity scene, open the **Hierarchy** panel.
-- Right-click in the hierarchy and select:
-  - **UI** → **Canvas**
+- In the **Hierarchy**, right-click and select:  
+  **UI** → **Canvas**
 
 ### 2. Add the Compass Controller Object
 
-- Right-click the Canvas and select **Create Empty**.
-- Name the new GameObject: `CompassController`
+- Right-click the Canvas and choose **Create Empty**.
+- Rename it to `CompassController`.
 - With `CompassController` selected, go to the **Inspector** and add the `Compass Controller` script component.
 
 ### 3. Add Child Objects
 
-Create the following child objects under `CompassController`:
+Create the following children under `CompassController`:
 
-- **CompassBar**: Right-click `CompassController`, go to **UI** → **Image**. Rename the object to `CompassBar`.
-- **CompassContent**: Right-click `CompassController`, select **Create Empty**, and rename it to `CompassContent`.
+- **CompassBar**:  
+  Right-click `CompassController`, go to **UI** → **Image**. Rename it to `CompassBar`.
+
+- **CompassContent**:  
+  Right-click `CompassController`, select **Create Empty**, and rename it to `CompassContent`.
 
 ---
 
 ## Step 2: Configure `CompassBar`
 
-1. Select `CompassBar` and update its settings:
-   - **Anchor Preset**: Hold `Shift + Alt` and select the **Top Center** preset.
+1. Select `CompassBar` and apply the following settings:
+   - **Anchor Preset**: Hold `Shift + Alt`, click the **Top Center** preset.
    - **RectTransform**:
      - **Y Position**: `-50`
      - **Width**: `1790`
      - **Height**: `70`
-   - **Source Image**: Assign a background image of your choice.
-   - **Color**: Optionally, change the image color to fit your theme.
+   - **Source Image**: Set a background image of your choice.
+   - **Color**: Optionally adjust the color based on the selected image.
 
 ---
 
 ## Step 3: Configure `CompassContent`
 
-1. Select `CompassContent` and update its settings:
-   - **Anchor Preset**: Hold `Shift + Alt` and select the **Top Center** preset.
+1. Select `CompassContent` and apply the following settings:
+   - **Anchor Preset**: Hold `Shift + Alt`, click the **Top Center** preset.
    - **RectTransform**:
      - **Y Position**: `-25`
      - **Width**: `1742`
      - **Height**: `120`  
-       *(Adjust the height based on your icon's maximum size. See the configuration section for more information.)*
+       *(Adjust height if your compass icons are larger.)*
    - Add a **Rect Mask 2D** component from the **Inspector**.
 
 ---
 
 ## Final Result
 
-After completing the above steps, your compass UI should look similar to the image below:
+Once completed, your compass UI should resemble the example below:
 
 > ![Compass UI Preview](insert-compass-image.png)
 
 ---
 
-## Next Steps: Configuring the Compass Controller
+## Next Steps
 
-Now that the UI is set up, the next section will guide you through configuring the `Compass Controller` script. You'll learn how to link it to your player and understand what each property does.
+With the compass UI set up, the next section will cover configuring the `Compass Controller` script to complete the system.
+
+It includes:
+
+- Connecting the compass to a player object.
+- Making icons update based on the player’s position and rotation.
+- Adding static directional icons (e.g., N, E, S, W) to the compass bar.
+- Adjusting how icons fade and scale depending on distance.
+- Exploring the Unity Events exposed by the script and how to use them.
+- A complete breakdown of every property in the `Compass Controller` Inspector — what they do and how to use them effectively.
