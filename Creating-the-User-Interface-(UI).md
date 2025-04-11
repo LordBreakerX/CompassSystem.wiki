@@ -7,7 +7,7 @@ You’ll create the visual layout used to display directional icons and other co
 
 ## Step 1: Set Up the Compass UI
 
-Follow the instructions below to build the compass UI in your Unity scene.
+Follow the instructions below to build the compass UI in your Unity project.
 
 ### 1. Create a Canvas
 
