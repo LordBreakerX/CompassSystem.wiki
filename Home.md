@@ -14,8 +14,10 @@ It expands on the README with additional images for clarity.
 
 ## [Creating the User Interface (UI)](Creating-the-User-Interface-(UI))
 
-A detailed guide for building the compass UI and configuring the main Compass script.  
-This is the core setup required to get the system working in your scene.
+This section provides a detailed guide for building the compass UI.  
+You’ll create the necessary UI elements that the compass system relies on. Script configuration is covered in a separate section.
+
+This setup ensures the compass visuals appear correctly in your scene and are ready for integration with the logic provided by the `Compass Controller` script.
 
 ---
 
