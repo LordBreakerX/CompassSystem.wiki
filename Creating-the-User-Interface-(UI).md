@@ -1,5 +1,3 @@
-## [Creating the User Interface (UI)](Creating-the-User-Interface-(UI))
-
 This section provides a step-by-step guide to building the UI for the compass system.  
 You’ll create the visual layout used to display directional icons and other compass elements in your scene.
 
