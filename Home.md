@@ -12,7 +12,7 @@ It expands on the README with additional images for clarity.
 
 ---
 
-## [Creating the Compass](Creating-the-Compass)
+## [Creating the User Interface (UI)](Creating-the-User-Interface-(UI))
 
 A detailed guide for building the compass UI and configuring the main Compass script.  
 This is the core setup required to get the system working in your scene.
