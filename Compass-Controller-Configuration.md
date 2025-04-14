@@ -69,8 +69,9 @@ The alpha (transparency) value of an icon when the player is at the **maximum vi
 The size of an icon when the player is at the **maximum view distance** from a landmark.
 
 - **Value:** Any number ≥ `0`  
-- **Note:** Cannot exceed the value set for **Max Icon Size**  
 - **Default:** `80`
+
+> **Note:** Cannot exceed the value set for **Max Icon Size**  
 
 ### Max Icon Size
 
