@@ -29,6 +29,7 @@ Specifies the maximum distance from a landmark at which it will still appear on 
 
 The distance from a landmark at which its icon appears at full opacity and maximum size.
 
+- **Value:** Any number ≥ `0`  
 - **Default:** `10`
 
 ### Player Transform
