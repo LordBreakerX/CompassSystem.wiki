@@ -1,4 +1,4 @@
-In this section, we will walk through each property of the Compass Controller one at a time. We’ll explain what each property does and how to configure it, following the setup used in the demo. By the end of this section, the Compass Controller will be fully configured and ready for use.
+In this section, we will walk through each property of the `Compass Controller` one at a time. We’ll explain what each property does and how to configure it, following the setup used in the demo. By the end of this section, the `Compass Controller` will be fully configured and ready for use.
 
 > Note: This guide follows the layout from the demo project. You are encouraged to adjust the values to better suit your project's style and specific needs.
 
@@ -29,7 +29,7 @@ The distance from a landmark at which its icon appears at full opacity and maxim
 **Default Value**: 10
 
 ### `Player Transform`
-The `Transform` used to associate the compass with a player. The compass uses this `Transform`’s position and rotation to determine which icons are visible and how they are positioned on the compass.
+The `Transform` used to associate the compass with a player. The compass uses the position and rotation of the `Transform` to determine which icons are visible and how they are positioned on the compass.
 
 You can use the player's `Transform` directly or assign a child `GameObject` created specifically for this purpose.
 
@@ -37,11 +37,11 @@ You can use the player's `Transform` directly or assign a child `GameObject` cre
 A reference to the `CompassContent` `GameObject` created in the [Creating the User Interface (UI)](Creating-the-User-Interface-(UI)) section. This `GameObject` will dynamically contain all compass icons.
 
 ### `Compass Icon Prefab`
-A reference to a prefab containing a single GameObject with an Image component.
+A reference to a prefab containing a single `GameObject` with an Image component.
 
-In the demo, the RectTransform of this prefab has a height and width of 80.
+In the demo, the `RectTransform` of this prefab has a height and width of 80.
 
-Example configuration from the demo is shown below:
+Example configuration of the general section from the demo is shown below:
 [Insert Image]
 
 ---
