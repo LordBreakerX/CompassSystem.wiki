@@ -49,30 +49,32 @@ Example configuration from the demo is shown below:
 # Icon Visuals Properties
 The Icon Visuals Properties section defines how icon visuals are affected based on the player’s distance from landmarks.
 
-Min Alpha
+### Min Alpha
 The alpha value (transparency) of an icon when the player is at the maximum view distance from a landmark.
 
-Range: 0 to 255
+**Range**: 0 to 255
 
-Default: 5
+**Default Value**: 5
 
-Min Icon Size
+### Min Icon Size
 The size of an icon when the player is at the maximum view distance from a landmark.
 
-Value: Any number ≥ 0
+**Value**: Any number ≥ 0
 
-Note: Cannot exceed the value set for Max Icon Size
+> Note: Cannot exceed the value set for Max Icon Size
 
-Default: 80
+**Default Value**: 80
 
-Max Icon Size
+### Max Icon Size
 The size of an icon when the player is at the optimal visual distance from a landmark.
 
-Value: Any number ≥ 0
+**Value**: Any number ≥ 0
 
-Default: 100
+**Default Value**: 100
 
-Directions Property
+---
+
+# Directions Property
 This section allows you to define which directional icons (e.g., North, East, South, West) appear on the compass. You can add as many direction entries as needed.
 
 Each direction entry has two fields:
