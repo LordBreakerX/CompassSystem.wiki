@@ -1,4 +1,4 @@
-In this section, we will walk through each property of the `CompassController` one at a time. We’ll explain what each property does and how to configure it, following the setup used in the demo. By the end of this section, the `CompassController` will be fully configured and ready for use.
+In this section, we will walk through each property of the `Compass Controller` one at a time. We’ll explain what each property does and how to configure it, following the setup used in the demo. By the end of this section, the `Compass Controller` will be fully configured and ready for use.
 
 > **Note:** This guide follows the layout from the demo project. You are encouraged to adjust the values to better suit your project's style and specific needs.
 
