@@ -48,7 +48,7 @@ A reference to a prefab containing a single GameObject with an `Image` component
 
 - In the demo, the `RectTransform` of this prefab has a height and width of `80`.
 
-> **Example configuration from the demo:**  
+> **Example configuration of general properties from the demo:**  
 > ![Compass Setup Example](insert-image-path-here)
 
 ---
@@ -79,6 +79,9 @@ The size of an icon when the player is at the **optimal visual distance** from a
 
 - **Value:** Any number ≥ `0`  
 - **Default:** `100`
+
+> **Example configuration of icon visuals properties from the demo:**  
+> ![Compass Setup Example](insert-image-path-here)
 
 ---
 
