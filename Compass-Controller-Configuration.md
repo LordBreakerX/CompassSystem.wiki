@@ -12,7 +12,7 @@ Determines the angular range around the player within which landmarks will appea
 
 **Range**: 0 to 360 degrees
 
-**Default**: 180
+**Default Value**: 180
 
 A value of 0 will show no icons, while 360 will show icons from all directions around the player.
 
@@ -21,12 +21,12 @@ Specifies the maximum distance from a landmark at which it will still appear on 
 
 **Value**: Any number ≥ 0
 
-**Default**: 100
+**Default Value**: 100
 
 ### Optimal Visual Distance
 The distance from a landmark at which its icon appears at full opacity and maximum size.
 
-**Default**: 10
+**Default Value**: 10
 
 ### Player Transform
 The Transform used to associate the compass with a player. The compass uses this Transform’s position and rotation to determine which icons are visible and how they are positioned on the compass.
