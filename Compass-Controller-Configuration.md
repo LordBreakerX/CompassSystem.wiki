@@ -17,7 +17,7 @@ The **General Properties** section includes essential settings required to get t
 | **Optimal Visual Distance** | Distance at which the icon appears at full opacity and size.                         | Any number ≥ 0                     | 10      |
 | **Player Transform** | Transform used to determine what icons are visible and their positions on the compass.       | Should belong to the player       | —       |
 | **Compass Content** | Reference to the `CompassContent` GameObject that holds compass icons.                        | Created in UI setup section       | —       |
-| **Compass Icon Prefab** | Prefab with a single GameObject and Image component.                                      | In demo: 80x80 size RectTransform | —       |
+| **Compass Icon Prefab** | Prefab with just a single GameObject and Image component.                                      | In demo: 80x80 size RectTransform | —       |
 
 > **Example configuration from the demo:**  
 > ![Compass Setup Example](insert-image-path-here)
