@@ -10,6 +10,10 @@ In this section, we will walk through each property of the Compass Controller on
 
 The **General Properties** section includes essential settings required to get the compass system working with landmarks.
 
+| Name | Description | Allowed Values | Default Value |
+| --- | --- | --- | --- |
+| Angle Threshold | Determines the angular range around the player within which landmarks will appear on the compass. | `0` to `360` degrees | `180` degrees | 
+
 ### Angle Threshold
 
 Determines the angular range around the player within which landmarks will appear on the compass.
