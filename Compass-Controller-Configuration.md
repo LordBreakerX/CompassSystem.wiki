@@ -1,41 +1,42 @@
-Compass Controller Configuration
 In this section, we will walk through each property of the Compass Controller one at a time. We’ll explain what each property does and how to configure it, following the setup used in the demo. By the end of this section, the Compass Controller will be fully configured and ready for use.
 
-Note: This guide follows the layout from the demo project. You are encouraged to adjust the values to better suit your project's style and specific needs.
+> Note: This guide follows the layout from the demo project. You are encouraged to adjust the values to better suit your project's style and specific needs.
 
-General Properties
+---
+
+# General Properties
 The General Properties section includes essential settings required to get the compass system working with landmarks.
 
-Angle Threshold
+### Angle Threshold
 Determines the angular range around the player within which landmarks will appear on the compass.
 
-Range: 0 to 360 degrees
+**Range**: 0 to 360 degrees
 
-Default: 180
+**Default**: 180
 
 A value of 0 will show no icons, while 360 will show icons from all directions around the player.
 
-Max View Distance
+### Max View Distance
 Specifies the maximum distance from a landmark at which it will still appear on the compass.
 
-Value: Any number ≥ 0
+**Value**: Any number ≥ 0
 
-Default: 100
+**Default**: 100
 
-Optimal Visual Distance
+### Optimal Visual Distance
 The distance from a landmark at which its icon appears at full opacity and maximum size.
 
-Default: 10
+**Default**: 10
 
-Player Transform
+### Player Transform
 The Transform used to associate the compass with a player. The compass uses this Transform’s position and rotation to determine which icons are visible and how they are positioned on the compass.
 
 You can use the player's Transform directly or assign a child GameObject created specifically for this purpose.
 
-Compass Content
+### Compass Content
 A reference to the CompassContent GameObject created in the Creating the User Interface (UI) section. This GameObject will dynamically contain all compass icons.
 
-Compass Icon Prefab
+### Compass Icon Prefab
 A reference to a prefab containing a single GameObject with an Image component.
 
 In the demo, the RectTransform of this prefab has a height and width of 80.
@@ -43,7 +44,9 @@ In the demo, the RectTransform of this prefab has a height and width of 80.
 Example configuration from the demo is shown below:
 [Insert Image]
 
-Icon Visuals Properties
+---
+
+# Icon Visuals Properties
 The Icon Visuals Properties section defines how icon visuals are affected based on the player’s distance from landmarks.
 
 Min Alpha
