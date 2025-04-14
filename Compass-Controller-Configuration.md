@@ -12,7 +12,7 @@ The **General Properties** section includes essential settings required to get t
 
 | Property            | Description                                                                                   | Notes                    | Default |
 |---------------------|-----------------------------------------------------------------------------------------------|------------------------------------|---------|
-| **Angle Threshold** | Determines the angular range around the player within which landmarks will appear on compass. | 0 to 360 degrees                   | 180     |
+| **Angle Threshold** | Determines the angular range around the player within which landmarks will appear on compass. | Value between 0–360 degrees                   | 180     |
 | **Max View Distance** | Maximum distance at which landmarks are still visible on the compass.                      | Any number ≥ 0                     | 100     |
 | **Optimal Visual Distance** | Distance at which the icon appears at full opacity and size.                         | Any number ≥ 0                     | 10      |
 | **Player Transform** | Transform used to determine what icons are visible and their positions on the compass.       | Should belong to the player       | —       |
