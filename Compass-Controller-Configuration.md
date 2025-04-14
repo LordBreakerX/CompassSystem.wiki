@@ -7,7 +7,7 @@ In this section, we will walk through each property of the Compass Controller on
 # General Properties
 The General Properties section includes essential settings required to get the compass system working with landmarks.
 
-### Angle Threshold
+### `Angle Threshold`
 Determines the angular range around the player within which landmarks will appear on the compass.
 
 **Range**: 0 to 360 degrees
@@ -16,27 +16,27 @@ Determines the angular range around the player within which landmarks will appea
 
 A value of 0 will show no icons, while 360 will show icons from all directions around the player.
 
-### Max View Distance
+### `Max View Distance`
 Specifies the maximum distance from a landmark at which it will still appear on the compass.
 
 **Value**: Any number ≥ 0
 
 **Default Value**: 100
 
-### Optimal Visual Distance
+### `Optimal Visual Distance`
 The distance from a landmark at which its icon appears at full opacity and maximum size.
 
 **Default Value**: 10
 
-### Player Transform
+### `Player Transform`
 The Transform used to associate the compass with a player. The compass uses this Transform’s position and rotation to determine which icons are visible and how they are positioned on the compass.
 
 You can use the player's Transform directly or assign a child GameObject created specifically for this purpose.
 
-### Compass Content
+### `Compass Content`
 A reference to the CompassContent GameObject created in the [Creating the User Interface (UI)](Creating-the-User-Interface-(UI)) section. This GameObject will dynamically contain all compass icons.
 
-### Compass Icon Prefab
+### `Compass Icon Prefab`
 A reference to a prefab containing a single GameObject with an Image component.
 
 In the demo, the RectTransform of this prefab has a height and width of 80.
