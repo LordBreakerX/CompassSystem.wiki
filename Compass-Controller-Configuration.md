@@ -105,7 +105,7 @@ A `Vector3` value that sets the world position of the direction icon.
 
 ---
 
-##Unity Events
+## Unity Events
 The Compass Controller includes two Unity Events:
 
 ### On Icon Added
