@@ -102,3 +102,14 @@ A `Vector3` value that sets the world position of the direction icon.
 
 > **Example configuration for North, East, South, and West:**  
 > ![Direction Setup Example](insert-direction-image-path-here)
+
+---
+
+##Unity Events
+The Compass Controller includes two Unity Events:
+
+**On Icon Added**
+Invoked when an icon is either added to the compass bar or becomes visible.
+
+**On Icon Removed**
+Invoked when an icon is either removed from the compass bar or becomes invisible.
