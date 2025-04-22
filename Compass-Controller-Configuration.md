@@ -108,8 +108,8 @@ A `Vector3` value that sets the world position of the direction icon.
 ##Unity Events
 The Compass Controller includes two Unity Events:
 
-**On Icon Added**
+### On Icon Added
 Invoked when an icon is either added to the compass bar or becomes visible.
 
-**On Icon Removed**
+### On Icon Removed
 Invoked when an icon is either removed from the compass bar or becomes invisible.
